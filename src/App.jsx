@@ -85,9 +85,10 @@ function App() {
             >
               {/* Added Love PNG as requested */}
               <img
-                src="/be_mine_sticker.gif"
+                src="/be_mine_be_mine.gif"
                 alt="Be Mine Valentine"
-                className="w-48 h-auto object-contain drop-shadow-sm"
+                className="w-48 h-auto object-contain"
+                style={{ mixBlendMode: 'multiply' }}
               />
 
               <div className="relative">
