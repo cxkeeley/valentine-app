@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-valentine-50: #fdf2f8;
+  --color-valentine-100: #fce7f3;
+  --color-valentine-200: #fbcfe8;
+  --color-valentine-300: #f9a8d4;
+  --color-valentine-400: #f472b6;
+  --color-valentine-500: #ec4899;
+  --color-valentine-600: #db2777;
+  --color-valentine-700: #be185d;
+  --color-valentine-800: #9d174d;
+  --color-valentine-900: #831843;
+
+  --font-display: 'Varela Round', sans-serif;
+
+  --animate-heartbeat: heartbeat 1s infinite;
+
+  @keyframes heartbeat {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+}
+
+body {
+  font-family: var(--font-display);
+  color: var(--color-valentine-900);
+  background-color: var(--color-valentine-50);
+}
+
+.heart-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 3.22l-.61-.6a5.5 5.5 0 0 0-7.78 7.77L10 18.78l8.39-8.4a5.5 5.5 0 0 0-7.78-7.77l-.61.61z' fill='%23fce7f3' fill-opacity='0.6'/%3E%3C/svg%3E");
+}
